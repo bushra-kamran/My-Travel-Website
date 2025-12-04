@@ -1,0 +1,172 @@
+/* body section start */
+body{
+    background-color: rgb(111, 163, 215,0.2);
+    margin: 10px;
+    padding: 0px;
+}
+/* body section end */
+/* nav section start */
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    font-size: 24px;
+    color: black;
+}
+.Logo{
+    font-weight: bolder;
+    color: midnightblue;
+    text-decoration-line: underline;
+    text-decoration-color:  midnightblue;
+    text-decoration-thickness: 4px;
+    font-family: "Lobster", sans-serif;
+
+}
+.Logo:hover{
+    font-size: 32px;
+    color:  #457B9D;
+    font-weight: bolder;
+    text-decoration-color: #457B9D;
+}
+.navbar:hover{
+    font-size: 32px;
+    font-weight: bolder;
+    cursor: pointer;
+}
+li{
+    list-style-type: none;
+}
+.btn{
+    font-family: "Lobster", sans-serif; 
+    background-color: midnightblue;
+    color: white;
+    font-size: 24px;
+    border-radius: 20px;
+    border: 2px solid black;  
+}
+.btn:hover{
+        background-color: #457B9D;
+        color: white;
+        font-size: 32px;
+        cursor: pointer;
+        font-weight: bold;
+    }
+a{
+    color: black;
+}
+a:hover{
+    color: #457B9D;
+}
+/* nav section end */
+/* ABOUT SECTION start*/
+    .about{
+      padding:70px 20px;
+      max-width:1100px;
+      margin:auto;
+      text-align:center;
+    }
+    .about h2{
+        font-size:36px;
+        margin-bottom:16px
+    }
+    .about p{
+        max-width:800px;
+        margin:auto;
+        font-size:18px;
+        color:#555} .about h2{
+        font-size:36px;
+        margin-bottom:16px
+    }
+    /* ABOUT SECTION end*/
+    /*circle img start*/
+ 
+.circleimg{
+   padding-top: 8px;
+   padding-left: 7%;
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(111, 163, 215,0.2);
+    border-radius: 14px;
+}
+h4{
+     font-family: "Lobster", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 30px;
+}
+h4:hover{
+    font-size: 21px;
+    font-weight: bolder;
+    color:  midnightblue;
+    text-decoration-line: underline;
+    text-decoration-color:  midnightblue;
+    text-decoration-thickness: 3px;
+    cursor: pointer;
+}
+/*circleimg section end*/
+/* form section start*/
+    .container {
+      max-width: 900px;
+      margin: 60px auto;
+      background-color:  rgb(111, 163, 215,0.2);
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px #457B9D;
+      border: 3px solid #457B9D;
+    }
+
+    h1 {
+      font-family: "Lobster", sans-serif;
+      text-align: center;
+      margin-bottom: 30px;
+      color: midnightblue
+    }
+
+    .contact-form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+    .contact-form select,
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 15px;
+      border: 2px solid #457B9D;
+      border-radius: 10px;
+      font-size: 16px;
+      resize: none;
+    }
+
+    .contact-form textarea {
+      height: 150px;
+    }
+
+    .submit-btn {
+      background-color: midnightblue;
+      color: #fff;
+      padding: 14px 30px;
+      border: none;
+      border-radius: 10px;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      font-family: "Lobster", sans-serif;
+    }
+
+    .submit-btn:hover {
+      background-color: #457B9D;
+    }
+ /* FOOTER section start */
+    footer{
+      padding:22px;
+      text-align:center;
+      background:midnightblue;
+      color:#fff;
+      margin-top:40px
+    }
+    i{
+      font-size: 16px;
+    }
+
+     /* FOOTER section end */
